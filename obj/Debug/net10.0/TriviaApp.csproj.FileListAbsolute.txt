@@ -1,0 +1,14 @@
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.AssemblyInfoInputs.cache
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.AssemblyInfo.cs
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.csproj.CoreCompileInputs.cache
+C:\Users\joaos\Learning Project\C#\TriviaApp\bin\Debug\net10.0\TriviaApp.exe
+C:\Users\joaos\Learning Project\C#\TriviaApp\bin\Debug\net10.0\TriviaApp.deps.json
+C:\Users\joaos\Learning Project\C#\TriviaApp\bin\Debug\net10.0\TriviaApp.runtimeconfig.json
+C:\Users\joaos\Learning Project\C#\TriviaApp\bin\Debug\net10.0\TriviaApp.dll
+C:\Users\joaos\Learning Project\C#\TriviaApp\bin\Debug\net10.0\TriviaApp.pdb
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.dll
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\refint\TriviaApp.dll
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.pdb
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\TriviaApp.genruntimeconfig.cache
+C:\Users\joaos\Learning Project\C#\TriviaApp\obj\Debug\net10.0\ref\TriviaApp.dll
